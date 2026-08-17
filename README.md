@@ -62,9 +62,7 @@ git clone [https://github.com/awaischatha3322/SchoolManagementSystem-WebForms.gi
 3. Configure your database in `Web.config`
 4. Press F5 to run the app locally
 
-# 📬 Contact
-
-Made by Awais and Rahat as a semester project. 
+# 📬 Contact 
 
 📧 Email: awaischatha3322@gmail.com  
 
