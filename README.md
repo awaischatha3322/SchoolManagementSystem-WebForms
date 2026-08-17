@@ -6,10 +6,8 @@ This is an **Admin Panel** for managing school operations, built using **ASP.NET
 # 📌 Key Features
 
 # 👨‍🎓 Student Management
-- Student Login & Registration
 - Register New Students
 - View All Students
-- Submit Student Fee
 - View Fee Records
 - Promote Students
 - View Promotion Records
@@ -32,7 +30,6 @@ This is an **Admin Panel** for managing school operations, built using **ASP.NET
 - ASP.NET Web Forms
 - C#
 - SQL Server
-- ADO.NET / Code-Behind
 - HTML / CSS
 - Bootstrap (UI Design)
 
