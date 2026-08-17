@@ -1,4 +1,4 @@
-# 🏫 Leads School Management System (ASP.NET Web Forms)
+# 🏫 School Management System-(ASP.NET Web Forms)
 
 This is an **Admin Panel** for managing school operations, built using **ASP.NET Web Forms**. It includes complete student and employee management features such as registration, fee submissions, attendance, salary handling, and more.
 
