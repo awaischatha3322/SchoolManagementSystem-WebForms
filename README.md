@@ -64,7 +64,7 @@ git clone [https://github.com/awaischatha3322/SchoolManagementSystem-WebForms.gi
 
 # 📬 Contact
 
-Made by Awais  
+Made by Awais and Rahat as a semester project. 
 
 📧 Email: awaischatha3322@gmail.com  
 
