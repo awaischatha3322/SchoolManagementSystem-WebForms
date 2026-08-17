@@ -71,6 +71,6 @@ Made by Awais
 
 📧 Email: awaischatha3322@gmail.com  
 
-🌐 GitHub: awaischatha3322
+🌐 GitHub: [awaischatha3322](https://github.com/awaischatha3322)
 
 
